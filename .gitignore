@@ -1,0 +1,17 @@
+# Secrets: never versioned (keys live in the operator's secrets manager or a local .env)
+.env
+.env.*
+!.env.example
+# Measurement outputs: records, traces, candidate outputs
+runs/
+*-traces/
+# Python and tooling
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+.pytest_cache/
+uv.lock.bak
+# OS and local scratch
+.DS_Store
+_to_delete/
